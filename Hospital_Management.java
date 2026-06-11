@@ -15,7 +15,7 @@ public class Hospital_Management {
 
 	public static void main(String[] args) throws ClassNotFoundException, SQLException {
 		Class.forName("com.mysql.cj.jdbc.Driver");
-		Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/hospital?user=root&password=Anush@8688");
+		Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/hospital?user=root&password=YOUR_PASSWORD");
 		boolean flag=true;
 		Scanner sc= new Scanner(System.in);
 		
